@@ -268,13 +268,22 @@
   const STORE = 'entromy_checklist_v1';
   let saveTimer = null;
 
-  // --- Storage (graceful fallback if localStorage unavailable) ---
+  // --- Storage ---
   function storeGet() {
-    try { const v = localStorage.getItem(STORE); return v ? JSON.parse(v) : {}; }
-    catch { return {}; }
+    try {
+      const v = localStorage.getItem(STORE);
+      return v ? JSON.parse(v) : {};
+    } catch(e) {
+      console.warn('localStorage read failed:', e);
+      return {};
+    }
   }
   function storeSet(data) {
-    try { localStorage.setItem(STORE, JSON.stringify(data)); } catch {}
+    try {
+      localStorage.setItem(STORE, JSON.stringify(data));
+    } catch(e) {
+      console.warn('localStorage write failed:', e);
+    }
   }
 
   // --- Collect all field values ---
