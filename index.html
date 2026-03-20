@@ -9,7 +9,6 @@
   body { font-family: 'Segoe UI', Arial, sans-serif; background: #f9fafb; color: #101828; padding: 32px 16px; }
   .page { max-width: 860px; margin: 0 auto; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 30px rgba(0,0,0,0.09); }
 
-  /* Header */
   .header { background: #459102; padding: 36px 48px 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
   .header-left h1 { font-size: 22px; font-weight: 700; color: #fff; line-height: 1.3; }
   .header-left p { font-size: 13px; color: rgba(255,255,255,0.80); margin-top: 6px; }
@@ -20,22 +19,18 @@
 
   .body { padding: 36px 48px 48px; }
 
-  /* Toolbar */
   .toolbar { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
   .toolbar-left { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
   .progress-label { font-size: 11px; font-weight: 700; color: #459102; text-transform: uppercase; letter-spacing: 1.2px; white-space: nowrap; }
   .progress-bar-bg { flex: 1; height: 8px; background: #d1fadf; border-radius: 99px; overflow: hidden; min-width: 60px; }
   .progress-bar-fill { height: 100%; width: 0%; background: #459102; border-radius: 99px; transition: width 0.4s ease; }
   .progress-pct { font-size: 15px; font-weight: 800; color: #101828; min-width: 38px; text-align: right; }
-  .save-note { font-size: 11px; color: #98a2b3; white-space: nowrap; }
-
-  .btn { font-size: 12px; font-weight: 600; border: none; border-radius: 6px; padding: 8px 16px; cursor: pointer; white-space: nowrap; transition: background 0.2s, opacity 0.2s; }
+  .btn { font-size: 12px; font-weight: 600; border: none; border-radius: 6px; padding: 8px 16px; cursor: pointer; white-space: nowrap; transition: background 0.2s; }
   .btn-download { background: #459102; color: #fff; }
   .btn-download:hover { background: #3a7a02; }
   .btn-reset { background: #101828; color: #fff; }
   .btn-reset:hover { background: #344054; }
 
-  /* Info box */
   .info-box { background: #f9fafb; border: 1px solid #e4e7ec; border-left: 4px solid #459102; border-radius: 8px; padding: 24px 28px; margin-bottom: 28px; }
   .info-box h2 { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #459102; margin-bottom: 18px; }
   .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
@@ -44,17 +39,16 @@
   .info-field input:focus { border-bottom-color: #459102; }
   .info-field input::placeholder { color: #c0c7d0; }
 
-  /* Sections */
   .section { margin-bottom: 24px; border-radius: 10px; border: 1px solid #e4e7ec; overflow: hidden; }
   .section-header { display: flex; align-items: center; gap: 14px; padding: 14px 22px; background: #459102; }
   .section-num { width: 28px; height: 28px; border-radius: 50%; background: #101828; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: #fff; flex-shrink: 0; }
   .section-title { font-size: 14px; font-weight: 700; color: #fff; flex: 1; }
+  .section-subtitle { font-size: 11px; color: rgba(255,255,255,0.75); font-weight: 400; margin-top: 1px; }
   .section-badge { font-size: 10px; padding: 3px 10px; border-radius: 20px; font-weight: 600; letter-spacing: 0.5px; }
   .badge-required { background: rgba(255,255,255,0.2); color: #fff; border: 1px solid rgba(255,255,255,0.45); }
   .badge-optional { background: rgba(255,255,255,0.1); color: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.25); }
   .section-body { padding: 16px 22px 20px; background: #fff; }
 
-  /* Check items */
   .check-item { display: flex; align-items: flex-start; gap: 12px; padding: 9px 0; border-bottom: 1px solid #f2f4f7; }
   .check-item:last-of-type { border-bottom: none; }
   .check-item input[type="checkbox"] { margin-top: 2px; width: 17px; height: 17px; accent-color: #459102; flex-shrink: 0; cursor: pointer; }
@@ -64,28 +58,24 @@
   .opt-tag { font-size: 11px; color: #459102; font-weight: 600; }
   .req-tag { font-size: 11px; color: #459102; font-weight: 700; }
 
-  /* Notes */
   .notes-area { margin-top: 14px; background: #f9fafb; border: 1px dashed #d0d5dd; border-radius: 6px; padding: 10px 14px; }
   .notes-area label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #667085; font-weight: 700; display: block; margin-bottom: 6px; }
   .notes-area textarea { width: 100%; border: none; background: transparent; resize: vertical; min-height: 48px; font-family: inherit; font-size: 13px; color: #344054; outline: none; }
 
-  /* Final */
   .final-section { background: #459102; border-radius: 10px; padding: 28px 32px; margin-top: 8px; }
   .final-section h2 { font-size: 14px; font-weight: 700; color: #fff; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
-  .final-icon { width: 26px; height: 26px; background: #101828; border: 2px solid #459102; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #459102; font-weight: 800; flex-shrink: 0; }
+  .final-icon { width: 26px; height: 26px; background: #101828; border: 2px solid #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #fff; font-weight: 800; flex-shrink: 0; }
   .final-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .final-check { grid-column: 1/-1; display: flex; align-items: center; gap: 10px; background: rgba(16,24,40,0.5); border: 1px solid rgba(16,24,40,0.3); border-radius: 6px; padding: 12px 16px; margin-bottom: 4px; }
-  .final-check input[type="checkbox"] { width: 18px; height: 18px; accent-color: #459102; cursor: pointer; }
-  .final-check label { font-size: 13.5px; color: #e4e7ec; font-weight: 600; cursor: pointer; }
+  .final-check input[type="checkbox"] { width: 18px; height: 18px; accent-color: #101828; cursor: pointer; }
+  .final-check label { font-size: 13.5px; color: #fff; font-weight: 600; cursor: pointer; }
   .final-field label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #fff; font-weight: 700; display: block; margin-bottom: 5px; }
-  .final-field input { width: 100%; border: none; border-bottom: 1.5px solid #344054; background: transparent; font-size: 15px; color: #e4e7ec; padding-bottom: 3px; outline: none; font-family: inherit; }
-  .final-field input::placeholder { color: #4a5568; }
-  .final-field input:focus { border-bottom-color: #459102; }
+  .final-field input { width: 100%; border: none; border-bottom: 1.5px solid rgba(255,255,255,0.4); background: transparent; font-size: 15px; color: #fff; padding-bottom: 3px; outline: none; font-family: inherit; }
+  .final-field input::placeholder { color: rgba(255,255,255,0.5); }
+  .final-field input:focus { border-bottom-color: #fff; }
 
-  /* Footer */
   .footer { text-align: center; font-size: 11px; color: #98a2b3; margin-top: 24px; padding-top: 16px; border-top: 1px solid #e4e7ec; }
 
-  /* Modal */
   .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 100; align-items: center; justify-content: center; }
   .modal-overlay.show { display: flex; }
   .modal { background: #fff; border-radius: 12px; padding: 32px; max-width: 400px; width: 90%; box-shadow: 0 20px 60px rgba(0,0,0,0.2); }
@@ -97,14 +87,12 @@
   .btn-confirm { font-size: 13px; font-weight: 600; color: #fff; background: #ef4444; border: none; border-radius: 6px; padding: 9px 18px; cursor: pointer; }
   .btn-confirm:hover { background: #dc2626; }
 
-  /* Toast */
   .toast { position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(80px); background: #101828; color: #fff; font-size: 13px; font-weight: 500; padding: 12px 22px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.2); transition: transform 0.3s ease; z-index: 300; white-space: nowrap; }
   .toast.show { transform: translateX(-50%) translateY(0); }
 </style>
 </head>
 <body>
 
-<!-- Reset modal -->
 <div class="modal-overlay" id="resetModal">
   <div class="modal">
     <h3>Reset Checklist?</h3>
@@ -116,7 +104,6 @@
   </div>
 </div>
 
-<!-- Toast -->
 <div class="toast" id="toast">✓ Progress saved</div>
 
 <div class="page">
@@ -134,14 +121,12 @@
 
   <div class="body">
 
-    <!-- Toolbar -->
     <div class="toolbar">
       <div class="toolbar-left">
         <span class="progress-label">Completion</span>
         <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressFill"></div></div>
         <span class="progress-pct" id="progressPct">0%</span>
       </div>
-      <span class="save-note" id="saveNote">Progress saves to this device</span>
       <button class="btn btn-download" onclick="downloadFile()">⬇ Download Checklist</button>
       <button class="btn btn-reset" onclick="openModal()">↺ New Survey</button>
     </div>
@@ -159,102 +144,158 @@
       </div>
     </div>
 
-    <!-- Section 1 -->
+    <!-- Section 1: Users, Roles & Access -->
     <div class="section">
       <div class="section-header">
         <div class="section-num">1</div>
-        <span class="section-title">Basics Review</span>
+        <div style="flex:1">
+          <div class="section-title">Users, Roles & Access</div>
+          <div class="section-subtitle">Complete before building — Admins, report viewers, survey access</div>
+        </div>
+        <span class="section-badge badge-required">Required</span>
+      </div>
+      <div class="section-body">
+        <div class="check-item"><input type="checkbox" data-key="c33"><label>At least one Organization Admin assigned <span class="req-tag">(required)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c34"><label>Survey Admin assigned if responsibilities are delegated <span class="opt-tag">(optional)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c35"><label>Report Viewer (Manager Access) assigned for read-only access <span class="opt-tag">(optional)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c36"><label>Reporting & insights owner identified</label></div>
+        <div class="notes-area"><label>Notes</label><textarea data-key="notes6" placeholder="Add notes here..."></textarea></div>
+      </div>
+    </div>
+
+    <!-- Section 2: Basics -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">2</div>
+        <div style="flex:1">
+          <div class="section-title">Basics</div>
+          <div class="section-subtitle">Wizard Step 1 — Survey name, schedule, timezone, language, automations</div>
+        </div>
         <span class="section-badge badge-required">Required</span>
       </div>
       <div class="section-body">
         <div class="check-item"><input type="checkbox" data-key="c1"><label>Internal survey name is clear and recognizable<span class="sub-note">Example: Jan 2026 ABC Feedback Survey</span></label></div>
         <div class="check-item"><input type="checkbox" data-key="c2"><label>Participant-facing survey title aligns with launch communications</label></div>
         <div class="check-item"><input type="checkbox" data-key="c3"><label>Survey launch behavior confirmed (immediate vs. scheduled)</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c4"><label>Survey close date is intentional and realistic</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c5"><label>Timezone is correct for participant population</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c4"><label>Survey close date set, typically for a 1–2 week window</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c5"><label>Launch timezone set according to company preference<span class="sub-note">Global clients may prefer earliest timezone for their employees, or a time when all employees are most likely working (e.g. 8–9am ET)</span></label></div>
         <div class="check-item"><input type="checkbox" data-key="c6"><label>Required survey languages selected</label></div>
         <div class="check-item"><input type="checkbox" data-key="c7"><label>Review of all auto-translation work (questions, title, launch & reminder emails)</label></div>
         <div class="check-item"><input type="checkbox" data-key="c8"><label>Automated reminders intentionally enabled or disabled</label></div>
         <div class="check-item"><input type="checkbox" data-key="c9"><label>Reminder frequency and behavior reviewed and selected</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c10"><label>Survey settings confirmed<span class="sub-note">Reporting threshold, crowdsourcing, collaboration nomination settings</span></label></div>
         <div class="notes-area"><label>Notes</label><textarea data-key="notes1" placeholder="Add notes here..."></textarea></div>
       </div>
     </div>
 
-    <!-- Section 2 -->
+    <!-- Section 3: VCP Criteria -->
     <div class="section">
       <div class="section-header">
-        <div class="section-num">2</div>
-        <span class="section-title">Demographic & Privacy Readiness</span>
-        <span class="section-badge badge-required">Required</span>
+        <div class="section-num">3</div>
+        <div style="flex:1">
+          <div class="section-title">VCP Criteria</div>
+          <div class="section-subtitle">Wizard Step 2 — Objectives, value drivers, key roles, org capabilities</div>
+        </div>
+        <span class="section-badge badge-optional">VCP Only</span>
       </div>
       <div class="section-body">
-        <div class="check-item"><input type="checkbox" data-key="c11"><label>Required demographics configured<span class="sub-note">Location, Role, Department, Title, Hire Date, etc.</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c12"><label>Demographic values are accurate and consistently formatted</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c13"><label>Privacy threshold behavior confirmed for each demographic cut</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c14"><label>Low-response groups identified and bucketed appropriately</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c10"><label>VCP workbook obtained from client <span class="opt-tag">(VCP only)</span><span class="sub-note">Should include value drivers, key roles, financial targets, and org capabilities</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c11"><label>Objectives & Value drivers configured in platform <span class="opt-tag">(VCP only)</span><span class="sub-note">Financial KPI, current and target EBITDA, target multiple, and business context</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c12"><label>Key roles added and mapped to value drivers <span class="opt-tag">(VCP only)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c13"><label>Org capabilities confirmed <span class="opt-tag">(VCP only)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c14"><label>Participant details obtained for CEO + 2 levels down <span class="opt-tag">(VCP only)</span></label></div>
         <div class="notes-area"><label>Notes</label><textarea data-key="notes2" placeholder="Add notes here..."></textarea></div>
       </div>
     </div>
 
-    <!-- Section 3 -->
+    <!-- Section 4: Participants -->
     <div class="section">
       <div class="section-header">
-        <div class="section-num">3</div>
-        <span class="section-title">Users, Roles & Access</span>
+        <div class="section-num">4</div>
+        <div style="flex:1">
+          <div class="section-title">Participants</div>
+          <div class="section-subtitle">Wizard Step 3 — Participant list, demographics, privacy</div>
+        </div>
         <span class="section-badge badge-required">Required</span>
       </div>
       <div class="section-body">
-        <div class="check-item"><input type="checkbox" data-key="c15"><label>At least one Organization Admin assigned <span class="req-tag">(required)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c16"><label>Survey Admin assigned if responsibilities are delegated <span class="opt-tag">(optional)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c17"><label>Report Viewer (Manager Access) assigned for read-only access <span class="opt-tag">(optional)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c18"><label>Survey execution owner identified</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c19"><label>Reporting & insights owner identified</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c15"><label>Participant list created and reviewed using the Entromy Template</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c16"><label>Required demographics configured<span class="sub-note">Location, Role, Department, Title, Hire Date, etc.</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c17"><label>Demographic values are accurate and consistently formatted</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c18"><label>Privacy threshold behavior confirmed for each demographic cut</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c19"><label>Low-response groups identified and bucketed appropriately</label></div>
         <div class="notes-area"><label>Notes</label><textarea data-key="notes3" placeholder="Add notes here..."></textarea></div>
       </div>
     </div>
 
-    <!-- Section 4 -->
+    <!-- Section 5: Questions -->
     <div class="section">
       <div class="section-header">
-        <div class="section-num">4</div>
-        <span class="section-title">Participant Readiness</span>
+        <div class="section-num">5</div>
+        <div style="flex:1">
+          <div class="section-title">Questions</div>
+          <div class="section-subtitle">Wizard Step 4 — Question set, customizations, VCP questions</div>
+        </div>
         <span class="section-badge badge-required">Required</span>
       </div>
       <div class="section-body">
-        <div class="check-item"><input type="checkbox" data-key="c20"><label>Participant list created and reviewed using the Entromy Template</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c20"><label>Question set confirmed and finalized</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c21"><label>Question customizations confirmed <span class="opt-tag">(if applicable)</span><span class="sub-note">Rank delay, seeding, and conditional logic reviewed and implemented</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c22"><label>Seed questions reviewed and added <span class="opt-tag">(if applicable)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c23"><label>VCP assessment questions created and configured <span class="opt-tag">(VCP only)</span><span class="sub-note">Conditional display logic applied — VCP questions should target senior leadership only (L1, L2, key roles)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c24"><label>Crowdsourcing settings confirmed and implemented<span class="sub-note">Verify crowdsourcing is enabled or disabled per client preference</span></label></div>
         <div class="notes-area"><label>Notes</label><textarea data-key="notes4" placeholder="Add notes here..."></textarea></div>
       </div>
     </div>
 
-    <!-- Section 5 -->
+    <!-- Section 6: Communication -->
     <div class="section">
       <div class="section-header">
-        <div class="section-num">5</div>
-        <span class="section-title">Communication & Launch Readiness</span>
+        <div class="section-num">6</div>
+        <div style="flex:1">
+          <div class="section-title">Communication</div>
+          <div class="section-subtitle">Wizard Step 5 — Launch email, reminders, welcome, thank you, SMS, kiosk</div>
+        </div>
         <span class="section-badge badge-optional">Mixed</span>
       </div>
       <div class="section-body">
-        <div class="check-item"><input type="checkbox" data-key="c21"><label>Launch messaging reviewed and finalized</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c22"><label>Reminder message reviewed and finalized</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c23"><label>Welcome message created and finalized <span class="opt-tag">(optional)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c24"><label>Thank you message created and finalized <span class="opt-tag">(optional)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c25"><label>Text message created and finalized <span class="opt-tag">(optional – SMS launches only)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c26"><label>Kiosk message reviewed and finalized <span class="opt-tag">(optional – kiosk launches only)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c27"><label>Kiosk QR Code & URL acquired and internal signage prepared <span class="opt-tag">(optional)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c28"><label>Whitelisting confirmed</label></div>
-        <div class="check-item"><input type="checkbox" data-key="c29"><label>Parent vs. child survey behavior understood <span class="opt-tag">(for 360s)</span></label></div>
-        <div class="check-item"><input type="checkbox" data-key="c30"><label>Internal expectations for participation monitoring aligned</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c25"><label>Launch (initial) email reviewed and finalized</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c26"><label>Reminder message reviewed and finalized</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c27"><label>Welcome message created and finalized <span class="opt-tag">(optional)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c28"><label>Thank you message created and finalized <span class="opt-tag">(optional)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c29"><label>Text message created and finalized <span class="opt-tag">(optional – SMS launches only)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c30"><label>Kiosk message reviewed and finalized <span class="opt-tag">(optional – kiosk launches only)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c31"><label>Kiosk QR Code & URL acquired and internal signage prepared <span class="opt-tag">(optional – kiosk launches only)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c32"><label>Whitelisting confirmed</label></div>
         <div class="notes-area"><label>Notes</label><textarea data-key="notes5" placeholder="Add notes here..."></textarea></div>
       </div>
     </div>
 
-    <!-- Final -->
+    <!-- Section 7: Preview & Launch -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">7</div>
+        <div style="flex:1">
+          <div class="section-title">Preview & Launch</div>
+          <div class="section-subtitle">Wizard Step 6 — Final review before go-live</div>
+        </div>
+        <span class="section-badge badge-required">Required</span>
+      </div>
+      <div class="section-body">
+        <div class="check-item"><input type="checkbox" data-key="c37"><label>Survey previewed and all content verified</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c38"><label>Parent vs. child survey behavior understood <span class="opt-tag">(360s only)</span></label></div>
+        <div class="check-item"><input type="checkbox" data-key="c39"><label>Internal expectations for participation monitoring aligned</label></div>
+        <div class="check-item"><input type="checkbox" data-key="c40"><label>Survey settings confirmed<span class="sub-note">Reporting threshold, crowdsourcing, and collaboration nomination settings</span></label></div>
+        <div class="notes-area"><label>Notes</label><textarea data-key="notes7" placeholder="Add notes here..."></textarea></div>
+      </div>
+    </div>
+
+    <!-- Final Confirmation -->
     <div class="final-section">
       <h2><div class="final-icon">✓</div>Final Confirmation</h2>
       <div class="final-grid">
         <div class="final-check"><input type="checkbox" data-key="cf1"><label>All checklist items completed</label></div>
         <div class="final-check"><input type="checkbox" data-key="cf2"><label>Survey approved for launch</label></div>
+        <div class="final-check"><input type="checkbox" data-key="cf3"><label>Scheduled launch implemented</label></div>
         <div class="final-field"><label>Approved By</label><input type="text" data-key="approvedBy" placeholder="Name"></div>
         <div class="final-field"><label>Date</label><input type="text" data-key="approvalDate" placeholder="MM/DD/YYYY"></div>
       </div>
@@ -268,25 +309,15 @@
   const STORE = 'entromy_checklist_v1';
   let saveTimer = null;
 
-  // --- Storage ---
   function storeGet() {
-    try {
-      const v = localStorage.getItem(STORE);
-      return v ? JSON.parse(v) : {};
-    } catch(e) {
-      console.warn('localStorage read failed:', e);
-      return {};
-    }
+    try { const v = localStorage.getItem(STORE); return v ? JSON.parse(v) : {}; }
+    catch(e) { console.warn('localStorage read failed:', e); return {}; }
   }
   function storeSet(data) {
-    try {
-      localStorage.setItem(STORE, JSON.stringify(data));
-    } catch(e) {
-      console.warn('localStorage write failed:', e);
-    }
+    try { localStorage.setItem(STORE, JSON.stringify(data)); }
+    catch(e) { console.warn('localStorage write failed:', e); }
   }
 
-  // --- Collect all field values ---
   function collect() {
     const data = {};
     document.querySelectorAll('[data-key]').forEach(el => {
@@ -296,7 +327,6 @@
     return data;
   }
 
-  // --- Apply saved data to UI ---
   function apply(data) {
     document.querySelectorAll('[data-key]').forEach(el => {
       if (el.dataset.key in data) {
@@ -307,7 +337,6 @@
     updateProgress();
   }
 
-  // --- Progress bar ---
   function updateProgress() {
     const boxes = document.querySelectorAll('input[type="checkbox"][data-key]');
     const total = boxes.length;
@@ -317,7 +346,6 @@
     document.getElementById('progressPct').textContent = p + '%';
   }
 
-  // --- Debounced save with toast ---
   function scheduleSave() {
     clearTimeout(saveTimer);
     saveTimer = setTimeout(() => {
@@ -333,7 +361,6 @@
     setTimeout(() => t.classList.remove('show'), 2200);
   }
 
-  // --- Reset ---
   function openModal() { document.getElementById('resetModal').classList.add('show'); }
   function closeModal() { document.getElementById('resetModal').classList.remove('show'); }
   function confirmReset() {
@@ -347,9 +374,7 @@
     showToast('↺ Checklist reset — ready for a new survey');
   }
 
-  // --- Download ---
   function downloadFile() {
-    // Bake current state into the HTML so the downloaded file opens pre-filled
     const data = collect();
     const script = `<script>window.__PRELOAD__=${JSON.stringify(data)}<\/script>`;
     const src = document.documentElement.outerHTML.replace('</head>', script + '</head>');
@@ -363,10 +388,8 @@
     showToast('⬇ Download started');
   }
 
-  // --- Init ---
   apply(storeGet());
 
-  // Load preloaded state if file was downloaded with data baked in
   if (window.__PRELOAD__) {
     apply(window.__PRELOAD__);
     storeSet(window.__PRELOAD__);
